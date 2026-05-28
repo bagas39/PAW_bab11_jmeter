@@ -1,0 +1,751 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1779831084313,457,Login csrf extractor,200,OK,Thread Group 1-1,text,true,,6386,121,3,3,http://127.0.0.1:8000/login,452,0,1
+1779831084543,621,Login csrf extractor,200,OK,Thread Group 1-2,text,true,,6386,121,4,4,http://127.0.0.1:8000/login,616,0,1
+1779831084766,779,Login csrf extractor,200,OK,Thread Group 1-3,text,true,,6386,121,6,6,http://127.0.0.1:8000/login,774,0,0
+1779831084973,1799,Login csrf extractor,200,OK,Thread Group 1-4,text,true,,6386,121,12,12,http://127.0.0.1:8000/login,1796,0,1
+1779831085196,2712,Login csrf extractor,200,OK,Thread Group 1-5,text,true,,6386,121,17,17,http://127.0.0.1:8000/login,2708,0,0
+1779831085415,2820,Login csrf extractor,200,OK,Thread Group 1-6,text,true,,6386,121,18,18,http://127.0.0.1:8000/login,2816,0,1
+1779831085633,3676,Login csrf extractor,200,OK,Thread Group 1-7,text,true,,6386,121,23,23,http://127.0.0.1:8000/login,3674,0,1
+1779831085853,3835,Login csrf extractor,200,OK,Thread Group 1-8,text,true,,6386,121,25,25,http://127.0.0.1:8000/login,3831,0,1
+1779831086074,3902,Login csrf extractor,200,OK,Thread Group 1-9,text,true,,6386,121,26,26,http://127.0.0.1:8000/login,3899,0,1
+1779831086293,3991,Login csrf extractor,200,OK,Thread Group 1-10,text,true,,6386,121,28,28,http://127.0.0.1:8000/login,3988,0,1
+1779831084771,5858,Simulasi login,200,OK,Thread Group 1-1,text,true,,33587,1863,29,29,http://127.0.0.1:8000/books,1640,0,1
+1779831084771,1644,Simulasi login-0,302,Found,Thread Group 1-1,text,true,,1492,1019,29,29,http://127.0.0.1:8000/login,1640,0,1
+1779831086415,4214,Simulasi login-1,200,OK,Thread Group 1-1,text,true,,32095,844,29,29,http://127.0.0.1:8000/books,4208,0,0
+1779831086513,4529,Login csrf extractor,200,OK,Thread Group 1-11,text,true,,6386,121,31,31,http://127.0.0.1:8000/login,4525,0,1
+1779831086735,4601,Login csrf extractor,200,OK,Thread Group 1-12,text,true,,6386,121,32,32,http://127.0.0.1:8000/login,4598,0,0
+1779831086954,5456,Login csrf extractor,200,OK,Thread Group 1-13,text,true,,6386,121,37,37,http://127.0.0.1:8000/login,5453,0,1
+1779831087174,5536,Login csrf extractor,200,OK,Thread Group 1-14,text,true,,6386,121,39,39,http://127.0.0.1:8000/login,5533,0,1
+1779831087395,5625,Login csrf extractor,200,OK,Thread Group 1-15,text,true,,6386,121,40,40,http://127.0.0.1:8000/login,5621,0,1
+1779831085164,8284,Simulasi login,200,OK,Thread Group 1-2,text,true,,33587,1863,42,42,http://127.0.0.1:8000/books,2387,0,1
+1779831085164,2391,Simulasi login-0,302,Found,Thread Group 1-2,text,true,,1492,1019,42,42,http://127.0.0.1:8000/login,2387,0,1
+1779831087556,5892,Simulasi login-1,200,OK,Thread Group 1-2,text,true,,32095,844,42,42,http://127.0.0.1:8000/books,5888,0,0
+1779831087614,6186,Login csrf extractor,200,OK,Thread Group 1-16,text,true,,6386,121,44,44,http://127.0.0.1:8000/login,6183,0,1
+1779831087836,6283,Login csrf extractor,200,OK,Thread Group 1-17,text,true,,6386,121,45,45,http://127.0.0.1:8000/login,6280,0,1
+1779831088057,7233,Login csrf extractor,200,OK,Thread Group 1-18,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,7230,0,1
+1779831088274,8125,Login csrf extractor,200,OK,Thread Group 1-19,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,8122,0,0
+1779831088494,8236,Login csrf extractor,200,OK,Thread Group 1-20,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,8231,0,1
+1779831088713,8514,Login csrf extractor,200,OK,Thread Group 1-21,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,8509,0,1
+1779831088934,8668,Login csrf extractor,200,OK,Thread Group 1-22,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,8663,0,0
+1779831085545,12479,Simulasi login,200,OK,Thread Group 1-3,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,3453,0,1
+1779831085545,3456,Simulasi login-0,302,Found,Thread Group 1-3,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,3453,0,1
+1779831089001,9023,Simulasi login-1,200,OK,Thread Group 1-3,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,9019,0,1
+1779831089154,9189,Login csrf extractor,200,OK,Thread Group 1-23,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,9186,0,0
+1779831089375,10022,Login csrf extractor,200,OK,Thread Group 1-24,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,10018,0,1
+1779831089594,10108,Login csrf extractor,200,OK,Thread Group 1-25,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,10104,0,0
+1779831089814,11118,Login csrf extractor,200,OK,Thread Group 1-26,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,11114,0,0
+1779831090033,12181,Login csrf extractor,200,OK,Thread Group 1-27,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,12175,0,1
+1779831090254,12343,Login csrf extractor,200,OK,Thread Group 1-28,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,12341,0,1
+1779831090474,13282,Login csrf extractor,200,OK,Thread Group 1-29,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,13279,0,1
+1779831090629,13562,Simulasi READ,200,OK,Thread Group 1-1,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,13559,0,1
+1779831090694,13822,Login csrf extractor,200,OK,Thread Group 1-30,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,13819,0,1
+1779831090913,13898,Login csrf extractor,200,OK,Thread Group 1-31,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,13895,0,1
+1779831091135,14866,Login csrf extractor,200,OK,Thread Group 1-32,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,14861,0,1
+1779831091354,15511,Login csrf extractor,200,OK,Thread Group 1-33,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,15509,0,1
+1779831091573,15441,Login csrf extractor,200,OK,Thread Group 1-34,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,15439,0,0
+1779831091793,15386,Login csrf extractor,200,OK,Thread Group 1-35,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,15384,0,1
+1779831092014,15319,Login csrf extractor,200,OK,Thread Group 1-36,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,15318,0,0
+1779831086772,20753,Simulasi login,200,OK,Thread Group 1-4,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,5352,0,1
+1779831086772,5356,Simulasi login-0,302,Found,Thread Group 1-4,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,5352,0,1
+1779831092128,15397,Simulasi login-1,200,OK,Thread Group 1-4,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,15395,0,0
+1779831092234,15442,Login csrf extractor,200,OK,Thread Group 1-37,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,15440,0,0
+1779831092454,15857,Login csrf extractor,200,OK,Thread Group 1-38,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,15856,0,1
+1779831092674,15801,Login csrf extractor,200,OK,Thread Group 1-39,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,15799,0,1
+1779831092894,16523,Login csrf extractor,200,OK,Thread Group 1-40,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,16520,0,1
+1779831093114,17448,Login csrf extractor,200,OK,Thread Group 1-41,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,17444,0,1
+1779831093334,17627,Login csrf extractor,200,OK,Thread Group 1-42,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,17622,0,1
+1779831093449,17862,Simulasi READ,200,OK,Thread Group 1-2,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,17858,0,0
+1779831093556,18180,Login csrf extractor,200,OK,Thread Group 1-43,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,18177,0,1
+1779831093777,18258,Login csrf extractor,200,OK,Thread Group 1-44,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,18255,0,1
+1779831094001,19124,Login csrf extractor,200,OK,Thread Group 1-45,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,19119,0,1
+1779831094223,19958,Login csrf extractor,200,OK,Thread Group 1-46,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,19954,0,1
+1779831094446,20017,Login csrf extractor,200,OK,Thread Group 1-47,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,20014,0,1
+1779831094668,20094,Login csrf extractor,200,OK,Thread Group 1-48,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,20092,0,1
+1779831094889,20127,Login csrf extractor,200,OK,Thread Group 1-49,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,20123,0,1
+1779831087908,27526,Simulasi login,200,OK,Thread Group 1-5,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,6979,0,1
+1779831087908,6984,Simulasi login-0,302,Found,Thread Group 1-5,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,6979,0,1
+1779831094892,20542,Simulasi login-1,200,OK,Thread Group 1-5,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,20539,0,1
+1779831095109,20611,Login csrf extractor,200,OK,Thread Group 1-50,text,true,,6386,121,50,50,http://127.0.0.1:8000/login,20609,0,1
+1779831088236,28551,Simulasi login,200,OK,Thread Group 1-6,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,7850,0,0
+1779831088236,7855,Simulasi login-0,302,Found,Thread Group 1-6,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,7850,0,0
+1779831096091,20696,Simulasi login-1,200,OK,Thread Group 1-6,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,20694,0,1
+1779831098024,22010,Simulasi READ,200,OK,Thread Group 1-3,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,22005,0,1
+1779831089310,32083,Simulasi login,200,OK,Thread Group 1-7,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,9708,0,1
+1779831089310,9711,Simulasi login-0,302,Found,Thread Group 1-7,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,9708,0,1
+1779831099022,22371,Simulasi login-1,200,OK,Thread Group 1-7,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,22368,0,0
+1779831089688,33812,Simulasi login,200,OK,Thread Group 1-8,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,10814,0,1
+1779831089688,10820,Simulasi login-0,302,Found,Thread Group 1-8,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,10814,0,1
+1779831100508,22992,Simulasi login-1,200,OK,Thread Group 1-8,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,22987,0,1
+1779831089977,34761,Simulasi login,200,OK,Thread Group 1-9,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,11835,0,0
+1779831089977,11840,Simulasi login-0,302,Found,Thread Group 1-9,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,11835,0,0
+1779831101817,22921,Simulasi login-1,200,OK,Thread Group 1-9,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,22915,0,1
+1779831090284,36648,Simulasi login,200,OK,Thread Group 1-10,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,13135,0,1
+1779831090284,13139,Simulasi login-0,302,Found,Thread Group 1-10,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,13135,0,1
+1779831103423,23509,Simulasi login-1,200,OK,Thread Group 1-10,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,23504,0,1
+1779831104191,23992,CRUD csrf extractor,200,OK,Thread Group 1-1,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,23989,0,1
+1779831091043,39139,Simulasi login,200,OK,Thread Group 1-11,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,14562,0,1
+1779831091043,14568,Simulasi login-0,302,Found,Thread Group 1-11,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,14562,0,1
+1779831105611,24571,Simulasi login-1,200,OK,Thread Group 1-11,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,24567,0,1
+1779831091336,40109,Simulasi login,200,OK,Thread Group 1-12,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,15342,0,1
+1779831091336,15344,Simulasi login-0,302,Found,Thread Group 1-12,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,15342,0,1
+1779831106680,24765,Simulasi login-1,200,OK,Thread Group 1-12,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,24760,0,1
+1779831107524,27615,Simulasi READ,200,OK,Thread Group 1-4,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,27612,0,1
+1779831092410,44007,Simulasi login,200,OK,Thread Group 1-13,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,15736,0,0
+1779831092410,15739,Simulasi login-0,302,Found,Thread Group 1-13,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,15736,0,0
+1779831108149,28268,Simulasi login-1,200,OK,Thread Group 1-13,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,28264,0,1
+1779831092710,45881,Simulasi login,200,OK,Thread Group 1-14,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,16266,0,1
+1779831092710,16275,Simulasi login-0,302,Found,Thread Group 1-14,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,16266,0,1
+1779831108984,29607,Simulasi login-1,200,OK,Thread Group 1-14,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,29603,0,1
+1779831093021,46675,Simulasi login,200,OK,Thread Group 1-15,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,17136,0,0
+1779831093021,17141,Simulasi login-0,302,Found,Thread Group 1-15,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,17136,0,0
+1779831110161,29535,Simulasi login-1,200,OK,Thread Group 1-15,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,29530,0,1
+1779831111310,30504,CRUD csrf extractor,200,OK,Thread Group 1-2,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,30500,0,1
+1779831093800,50038,Simulasi login,200,OK,Thread Group 1-16,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,19013,0,1
+1779831093800,19020,Simulasi login-0,302,Found,Thread Group 1-16,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,19013,0,1
+1779831112819,31019,Simulasi login-1,200,OK,Thread Group 1-16,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,31016,0,1
+1779831094120,50892,Simulasi login,200,OK,Thread Group 1-17,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,19675,0,0
+1779831094120,19679,Simulasi login-0,302,Found,Thread Group 1-17,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,19675,0,0
+1779831113798,31214,Simulasi login-1,200,OK,Thread Group 1-17,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,31210,0,1
+1779831115434,33385,Simulasi READ,200,OK,Thread Group 1-5,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,33382,0,0
+1779831095290,54907,Simulasi login,200,OK,Thread Group 1-18,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,21134,0,1
+1779831095290,21139,Simulasi login-0,302,Found,Thread Group 1-18,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,21134,0,1
+1779831116428,33769,Simulasi login-1,200,OK,Thread Group 1-18,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,33765,0,1
+1779831116786,33850,Simulasi READ,200,OK,Thread Group 1-6,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,33846,0,1
+1779831096399,54639,Simulasi login,200,OK,Thread Group 1-19,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,21066,0,1
+1779831096399,21068,Simulasi login-0,302,Found,Thread Group 1-19,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,21066,0,1
+1779831117466,33572,Simulasi login-1,200,OK,Thread Group 1-19,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,33569,0,1
+1779831096730,54731,Simulasi login,200,OK,Thread Group 1-20,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,21498,0,1
+1779831096730,21502,Simulasi login-0,302,Found,Thread Group 1-20,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,21498,0,1
+1779831118231,33230,Simulasi login-1,200,OK,Thread Group 1-20,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,33226,0,1
+1779831097227,54709,Simulasi login,200,OK,Thread Group 1-21,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,21748,0,2
+1779831097227,21751,Simulasi login-0,302,Found,Thread Group 1-21,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,21748,0,2
+1779831118977,32959,Simulasi login-1,200,OK,Thread Group 1-21,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,32953,0,0
+1779831097602,54725,Simulasi login,200,OK,Thread Group 1-22,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,22032,0,1
+1779831097602,22036,Simulasi login-0,302,Found,Thread Group 1-22,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,22032,0,1
+1779831119637,32690,Simulasi login-1,200,OK,Thread Group 1-22,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,32685,0,1
+1779831120033,32704,CRUD csrf extractor,200,OK,Thread Group 1-3,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,32700,0,1
+1779831098343,54852,Simulasi login,200,OK,Thread Group 1-23,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,22603,0,1
+1779831098343,22608,Simulasi login-0,302,Found,Thread Group 1-23,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,22603,0,1
+1779831120950,32245,Simulasi login-1,200,OK,Thread Group 1-23,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,32242,0,1
+1779831121392,32167,Simulasi READ,200,OK,Thread Group 1-7,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,32162,0,1
+1779831099398,54501,Simulasi login,200,OK,Thread Group 1-24,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,22824,0,0
+1779831099398,22828,Simulasi login-0,302,Found,Thread Group 1-24,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,22824,0,0
+1779831122224,31675,Simulasi login-1,200,OK,Thread Group 1-24,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,31671,0,1
+1779831099702,54626,Simulasi login,200,OK,Thread Group 1-25,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,23370,0,1
+1779831099702,23374,Simulasi login-0,302,Found,Thread Group 1-25,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,23370,0,1
+1779831123075,31253,Simulasi login-1,200,OK,Thread Group 1-25,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,31249,0,1
+1779831123498,31239,Simulasi READ,200,OK,Thread Group 1-8,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,31237,0,1
+1779831100933,54103,Simulasi login,200,OK,Thread Group 1-26,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,23457,0,1
+1779831100933,23461,Simulasi login-0,302,Found,Thread Group 1-26,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,23457,0,1
+1779831124392,30644,Simulasi login-1,200,OK,Thread Group 1-26,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,30640,0,1
+1779831124736,30716,Simulasi READ,200,OK,Thread Group 1-9,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,30712,0,1
+1779831102214,53569,Simulasi login,200,OK,Thread Group 1-27,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,23363,0,2
+1779831102214,23368,Simulasi login-0,302,Found,Thread Group 1-27,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,23363,0,2
+1779831125581,30202,Simulasi login-1,200,OK,Thread Group 1-27,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,30198,0,1
+1779831102597,53548,Simulasi login,200,OK,Thread Group 1-28,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,23888,0,1
+1779831102597,23893,Simulasi login-0,302,Found,Thread Group 1-28,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,23888,0,1
+1779831126488,29657,Simulasi login-1,200,OK,Thread Group 1-28,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,29655,0,1
+1779831126932,29516,Simulasi READ,200,OK,Thread Group 1-10,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,29512,0,1
+1779831103756,53082,Simulasi login,200,OK,Thread Group 1-29,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,24047,0,1
+1779831103756,24051,Simulasi login-0,302,Found,Thread Group 1-29,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,24047,0,1
+1779831127806,29032,Simulasi login-1,200,OK,Thread Group 1-29,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,29028,0,1
+1779831104516,52970,Simulasi login,200,OK,Thread Group 1-30,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,24489,0,1
+1779831104516,24492,Simulasi login-0,302,Found,Thread Group 1-30,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,24489,0,1
+1779831129007,28479,Simulasi login-1,200,OK,Thread Group 1-30,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,28476,0,0
+1779831104812,53082,Simulasi login,200,OK,Thread Group 1-31,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,24915,0,1
+1779831104812,24919,Simulasi login-0,302,Found,Thread Group 1-31,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,24915,0,1
+1779831129730,28164,Simulasi login-1,200,OK,Thread Group 1-31,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,28159,0,1
+1779831130182,28081,Simulasi READ,200,OK,Thread Group 1-11,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,28078,0,1
+1779831106002,52616,Simulasi login,200,OK,Thread Group 1-32,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,24948,0,1
+1779831106002,24953,Simulasi login-0,302,Found,Thread Group 1-32,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,24948,0,1
+1779831130955,27663,Simulasi login-1,200,OK,Thread Group 1-32,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,27657,0,1
+1779831131444,27635,Simulasi READ,200,OK,Thread Group 1-12,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,27632,0,2
+1779831106864,52556,Simulasi login,200,OK,Thread Group 1-33,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,25417,0,1
+1779831106864,25420,Simulasi login-0,302,Found,Thread Group 1-33,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,25417,0,1
+1779831132285,27135,Simulasi login-1,200,OK,Thread Group 1-33,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,27133,0,1
+1779831107013,52778,Simulasi login,200,OK,Thread Group 1-34,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,26086,0,1
+1779831107013,26090,Simulasi login-0,302,Found,Thread Group 1-34,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,26086,0,1
+1779831133104,26687,Simulasi login-1,200,OK,Thread Group 1-34,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,26683,0,1
+1779831107178,53031,Simulasi login,200,OK,Thread Group 1-35,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,26766,0,1
+1779831107178,26770,Simulasi login-0,302,Found,Thread Group 1-35,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,26766,0,1
+1779831133949,26260,Simulasi login-1,200,OK,Thread Group 1-35,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,26256,0,1
+1779831107333,53259,Simulasi login,200,OK,Thread Group 1-36,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,27443,0,0
+1779831107333,27447,Simulasi login-0,302,Found,Thread Group 1-36,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,27443,0,0
+1779831134781,25811,Simulasi login-1,200,OK,Thread Group 1-36,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,25807,0,1
+1779831135140,25805,CRUD csrf extractor,200,OK,Thread Group 1-4,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,25800,0,1
+1779831107675,53685,Simulasi login,200,OK,Thread Group 1-37,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,28354,0,1
+1779831107675,28357,Simulasi login-0,302,Found,Thread Group 1-37,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,28354,0,1
+1779831136033,25327,Simulasi login-1,200,OK,Thread Group 1-37,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,25322,0,1
+1779831136418,25313,Simulasi READ,200,OK,Thread Group 1-13,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,25310,0,1
+1779831108311,53744,Simulasi login,200,OK,Thread Group 1-38,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,28929,0,0
+1779831108311,28933,Simulasi login-0,302,Found,Thread Group 1-38,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,28929,0,0
+1779831137244,24811,Simulasi login-1,200,OK,Thread Group 1-38,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,24808,0,1
+1779831108474,53906,Simulasi login,200,OK,Thread Group 1-39,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,29636,0,0
+1779831108474,29640,Simulasi login-0,302,Found,Thread Group 1-39,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,29636,0,0
+1779831138114,24266,Simulasi login-1,200,OK,Thread Group 1-39,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,24263,0,1
+1779831138592,24193,Simulasi READ,200,OK,Thread Group 1-14,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,24190,0,0
+1779831109416,53706,Simulasi login,200,OK,Thread Group 1-40,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,29877,0,1
+1779831109416,29880,Simulasi login-0,302,Found,Thread Group 1-40,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,29877,0,1
+1779831139296,23826,Simulasi login-1,200,OK,Thread Group 1-40,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,23823,0,1
+1779831139697,23761,Simulasi READ,200,OK,Thread Group 1-15,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,23757,0,1
+1779831110561,53317,Simulasi login,200,OK,Thread Group 1-41,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,29962,0,1
+1779831110561,29967,Simulasi login-0,302,Found,Thread Group 1-41,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,29962,0,1
+1779831140528,23350,Simulasi login-1,200,OK,Thread Group 1-41,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,23346,0,1
+1779831110961,53322,Simulasi login,200,OK,Thread Group 1-42,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,30461,0,1
+1779831110961,30464,Simulasi login-0,302,Found,Thread Group 1-42,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,30461,0,1
+1779831141425,22858,Simulasi login-1,200,OK,Thread Group 1-42,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,22855,0,1
+1779831111735,53302,Simulasi login,200,OK,Thread Group 1-43,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,30962,0,1
+1779831111735,30965,Simulasi login-0,302,Found,Thread Group 1-43,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,30962,0,1
+1779831142701,22336,Simulasi login-1,200,OK,Thread Group 1-43,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,22331,0,1
+1779831112034,53378,Simulasi login,200,OK,Thread Group 1-44,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,31487,0,1
+1779831112034,31490,Simulasi login-0,302,Found,Thread Group 1-44,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,31487,0,1
+1779831143525,21887,Simulasi login-1,200,OK,Thread Group 1-44,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,21886,0,1
+1779831143839,21947,Simulasi READ,200,OK,Thread Group 1-16,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,21944,0,1
+1779831113124,53065,Simulasi login,200,OK,Thread Group 1-45,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,31532,0,1
+1779831113124,31537,Simulasi login-0,302,Found,Thread Group 1-45,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,31532,0,1
+1779831144662,21527,Simulasi login-1,200,OK,Thread Group 1-45,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,21522,0,1
+1779831145013,21566,Simulasi READ,200,OK,Thread Group 1-17,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,21563,0,1
+1779831114181,52768,Simulasi login,200,OK,Thread Group 1-46,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,31605,0,1
+1779831114181,31610,Simulasi login-0,302,Found,Thread Group 1-46,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,31605,0,1
+1779831145792,21157,Simulasi login-1,200,OK,Thread Group 1-46,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,21153,0,1
+1779831114462,52886,Simulasi login,200,OK,Thread Group 1-47,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,32215,0,1
+1779831114462,32219,Simulasi login-0,302,Found,Thread Group 1-47,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,32215,0,1
+1779831146683,20665,Simulasi login-1,200,OK,Thread Group 1-47,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,20660,0,1
+1779831114761,52992,Simulasi login,200,OK,Thread Group 1-48,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,32782,0,1
+1779831114761,32787,Simulasi login-0,302,Found,Thread Group 1-48,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,32782,0,1
+1779831147549,20204,Simulasi login-1,200,OK,Thread Group 1-48,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,20199,0,1
+1779831115015,53160,Simulasi login,200,OK,Thread Group 1-49,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,33385,0,1
+1779831115015,33388,Simulasi login-0,302,Found,Thread Group 1-49,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,33385,0,1
+1779831148404,19771,Simulasi login-1,200,OK,Thread Group 1-49,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,19767,0,1
+1779831148820,19684,CRUD csrf extractor,200,OK,Thread Group 1-5,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19681,0,1
+1779831115719,53207,Simulasi login,200,OK,Thread Group 1-50,text,true,,33587,1863,50,50,http://127.0.0.1:8000/books,34038,0,1
+1779831115719,34042,Simulasi login-0,302,Found,Thread Group 1-50,text,true,,1492,1019,50,50,http://127.0.0.1:8000/login,34038,0,1
+1779831149762,19164,Simulasi login-1,200,OK,Thread Group 1-50,text,true,,32095,844,50,50,http://127.0.0.1:8000/books,19160,0,1
+1779831150198,19094,Simulasi READ,200,OK,Thread Group 1-18,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19092,0,1
+1779831150637,18935,CRUD csrf extractor,200,OK,Thread Group 1-6,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18932,0,1
+1779831151040,18954,Simulasi READ,200,OK,Thread Group 1-19,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18949,0,0
+1779831151463,18892,Simulasi READ,200,OK,Thread Group 1-20,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18889,0,1
+1779831151936,18774,Simulasi READ,200,OK,Thread Group 1-21,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18771,0,1
+1779831152328,18852,Simulasi READ,200,OK,Thread Group 1-22,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18847,0,1
+1779831153196,18682,Simulasi READ,200,OK,Thread Group 1-23,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18679,0,1
+1779831153559,18668,CRUD csrf extractor,200,OK,Thread Group 1-7,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18663,0,1
+1779831153901,18724,Simulasi READ,200,OK,Thread Group 1-24,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18720,0,1
+1779831154329,18652,Simulasi READ,200,OK,Thread Group 1-25,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18649,0,1
+1779831154739,18645,CRUD csrf extractor,200,OK,Thread Group 1-8,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18642,0,0
+1779831155037,18817,Simulasi READ,200,OK,Thread Group 1-26,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18813,0,0
+1779831155453,18796,CRUD csrf extractor,200,OK,Thread Group 1-9,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18793,0,1
+1779831155784,18834,Simulasi READ,200,OK,Thread Group 1-27,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18832,0,1
+1779831156146,18891,Simulasi READ,200,OK,Thread Group 1-28,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18888,0,1
+1779831156448,18949,CRUD csrf extractor,200,OK,Thread Group 1-10,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18946,0,1
+1779831156838,18890,Simulasi READ,200,OK,Thread Group 1-29,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18887,0,1
+1779831128182,48004,Simulasi CREATE,200,OK,Thread Group 1-1,text,true,,33593,1929,50,50,http://127.0.0.1:8000/books,29003,0,1
+1779831128182,29007,Simulasi CREATE-0,302,Found,Thread Group 1-1,text,true,,1492,1085,50,50,http://127.0.0.1:8000/books,29003,0,1
+1779831157189,18997,Simulasi CREATE-1,200,OK,Thread Group 1-1,text,true,,32101,844,50,50,http://127.0.0.1:8000/books,18994,0,1
+1779831157486,19056,Simulasi READ,200,OK,Thread Group 1-30,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19053,0,1
+1779831157894,18969,Simulasi READ,200,OK,Thread Group 1-31,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18966,0,1
+1779831158263,18973,CRUD csrf extractor,200,OK,Thread Group 1-11,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18969,0,0
+1779831158618,18993,Simulasi READ,200,OK,Thread Group 1-32,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18988,0,1
+1779831159080,18873,CRUD csrf extractor,200,OK,Thread Group 1-12,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18869,0,0
+1779831159419,18899,Simulasi READ,200,OK,Thread Group 1-33,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18893,0,1
+1779831159790,18946,Simulasi READ,200,OK,Thread Group 1-34,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18943,0,1
+1779831160208,18914,Simulasi READ,200,OK,Thread Group 1-35,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18909,0,1
+1779831160591,18882,Simulasi READ,200,OK,Thread Group 1-36,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18878,0,1
+1779831161359,18994,Simulasi READ,200,OK,Thread Group 1-37,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,18991,0,1
+1779831161730,18977,CRUD csrf extractor,200,OK,Thread Group 1-13,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18972,0,1
+1779831162056,19079,Simulasi READ,200,OK,Thread Group 1-38,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19076,0,0
+1779831162381,19084,Simulasi READ,200,OK,Thread Group 1-39,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19081,0,0
+1779831162785,19070,CRUD csrf extractor,200,OK,Thread Group 1-14,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19065,0,0
+1779831163123,19198,Simulasi READ,200,OK,Thread Group 1-40,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19194,0,0
+1779831163459,19225,CRUD csrf extractor,200,OK,Thread Group 1-15,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19222,0,1
+1779831163878,19213,Simulasi READ,200,OK,Thread Group 1-41,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19209,0,1
+1779831164283,19269,Simulasi READ,200,OK,Thread Group 1-42,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19265,0,1
+1779831141815,42124,Simulasi CREATE,200,OK,Thread Group 1-2,text,true,,33593,1929,50,50,http://127.0.0.1:8000/books,22785,0,2
+1779831141815,22788,Simulasi CREATE-0,302,Found,Thread Group 1-2,text,true,,1492,1085,50,50,http://127.0.0.1:8000/books,22785,0,2
+1779831164602,19337,Simulasi CREATE-1,200,OK,Thread Group 1-2,text,true,,32101,844,50,50,http://127.0.0.1:8000/books,19331,0,1
+1779831165036,19268,Simulasi READ,200,OK,Thread Group 1-43,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19263,0,1
+1779831165411,19300,Simulasi READ,200,OK,Thread Group 1-44,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19299,0,1
+1779831165785,19275,CRUD csrf extractor,200,OK,Thread Group 1-16,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19271,0,1
+1779831166188,19243,Simulasi READ,200,OK,Thread Group 1-45,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19241,0,1
+1779831166578,19322,CRUD csrf extractor,200,OK,Thread Group 1-17,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19318,0,1
+1779831166949,19320,Simulasi READ,200,OK,Thread Group 1-46,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19316,0,1
+1779831167348,19328,Simulasi READ,200,OK,Thread Group 1-47,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19324,0,1
+1779831167754,19344,Simulasi READ,200,OK,Thread Group 1-48,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19339,0,1
+1779831168175,19345,Simulasi READ,200,OK,Thread Group 1-49,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19341,0,1
+1779831168926,19430,Simulasi READ,200,OK,Thread Group 1-50,text,true,,8164,846,50,50,http://127.0.0.1:8000/books/1,19426,0,1
+1779831169292,19484,CRUD csrf extractor,200,OK,Thread Group 1-18,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19479,0,0
+1779831169994,19618,CRUD csrf extractor,200,OK,Thread Group 1-19,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19614,0,1
+1779831170355,19642,CRUD csrf extractor,200,OK,Thread Group 1-20,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19637,0,1
+1779831170711,19666,CRUD csrf extractor,200,OK,Thread Group 1-21,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19661,0,1
+1779831171181,19575,CRUD csrf extractor,200,OK,Thread Group 1-22,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19571,0,1
+1779831152737,38361,Simulasi CREATE,200,OK,Thread Group 1-3,text,true,,33593,1929,50,50,http://127.0.0.1:8000/books,18799,0,1
+1779831152737,18800,Simulasi CREATE-0,302,Found,Thread Group 1-3,text,true,,1492,1085,50,50,http://127.0.0.1:8000/books,18799,0,1
+1779831171539,19559,Simulasi CREATE-1,200,OK,Thread Group 1-3,text,true,,32101,844,50,50,http://127.0.0.1:8000/books,19557,0,1
+1779831171878,19597,CRUD csrf extractor,200,OK,Thread Group 1-23,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19592,0,1
+1779831172625,19552,CRUD csrf extractor,200,OK,Thread Group 1-24,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19549,0,1
+1779831172981,19483,CRUD csrf extractor,200,OK,Thread Group 1-25,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19480,0,1
+1779831173854,19406,CRUD csrf extractor,200,OK,Thread Group 1-26,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19401,0,1
+1779831174618,19313,CRUD csrf extractor,200,OK,Thread Group 1-27,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19310,0,0
+1779831175038,19346,CRUD csrf extractor,200,OK,Thread Group 1-28,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19342,0,0
+1779831175728,19389,CRUD csrf extractor,200,OK,Thread Group 1-29,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19386,0,1
+1779831176542,19015,CRUD csrf extractor,200,OK,Thread Group 1-30,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19010,0,1
+1779831176863,19083,CRUD csrf extractor,200,OK,Thread Group 1-31,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19079,0,2
+1779831177611,19165,CRUD csrf extractor,200,OK,Thread Group 1-32,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19161,0,1
+1779831178318,19209,CRUD csrf extractor,200,OK,Thread Group 1-33,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19205,0,1
+1779831178737,19248,CRUD csrf extractor,200,OK,Thread Group 1-34,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19243,0,0
+1779831179122,19223,CRUD csrf extractor,200,OK,Thread Group 1-35,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19219,0,1
+1779831179473,19284,CRUD csrf extractor,200,OK,Thread Group 1-36,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19282,0,1
+1779831160944,38270,Simulasi CREATE,200,OK,Thread Group 1-4,text,true,,34338,1929,50,50,http://127.0.0.1:8000/books,18993,0,1
+1779831160944,18998,Simulasi CREATE-0,302,Found,Thread Group 1-4,text,true,,1492,1085,50,50,http://127.0.0.1:8000/books,18993,0,1
+1779831179942,19272,Simulasi CREATE-1,200,OK,Thread Group 1-4,text,true,,32846,844,50,50,http://127.0.0.1:8000/books,19268,0,1
+1779831180353,19168,CRUD csrf extractor,200,OK,Thread Group 1-37,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19164,0,1
+1779831181135,19281,CRUD csrf extractor,200,OK,Thread Group 1-38,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19279,0,1
+1779831181465,19337,CRUD csrf extractor,200,OK,Thread Group 1-39,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19332,0,1
+1779831182322,19400,CRUD csrf extractor,200,OK,Thread Group 1-40,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19396,0,1
+1779831183092,19426,CRUD csrf extractor,200,OK,Thread Group 1-41,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19422,0,1
+1779831183552,19436,CRUD csrf extractor,200,OK,Thread Group 1-42,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19433,0,1
+1779831184304,19018,CRUD csrf extractor,200,OK,Thread Group 1-43,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,19014,0,1
+1779831184712,18950,CRUD csrf extractor,200,OK,Thread Group 1-44,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18947,0,0
+1779831185432,18985,CRUD csrf extractor,200,OK,Thread Group 1-45,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18982,0,1
+1779831186268,18825,CRUD csrf extractor,200,OK,Thread Group 1-46,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18820,0,1
+1779831186675,18753,CRUD csrf extractor,200,OK,Thread Group 1-47,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18750,0,1
+1779831187097,18660,CRUD csrf extractor,200,OK,Thread Group 1-48,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18658,0,1
+1779831187519,18580,CRUD csrf extractor,200,OK,Thread Group 1-49,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18577,0,1
+1779831168504,38003,Simulasi CREATE,200,OK,Thread Group 1-5,text,true,,34338,1929,50,50,http://127.0.0.1:8000/books,19447,0,1
+1779831168504,19451,Simulasi CREATE-0,302,Found,Thread Group 1-5,text,true,,1492,1085,50,50,http://127.0.0.1:8000/books,19447,0,1
+1779831187954,18553,Simulasi CREATE-1,200,OK,Thread Group 1-5,text,true,,32846,844,50,50,http://127.0.0.1:8000/books,18550,0,1
+1779831188355,18455,CRUD csrf extractor,200,OK,Thread Group 1-50,text,true,,8417,851,50,50,http://127.0.0.1:8000/books/create,18452,0,1
+1779831169573,37945,Simulasi CREATE,200,OK,Thread Group 1-6,text,true,,34338,1929,50,50,http://127.0.0.1:8000/books,19609,0,1
+1779831169573,19614,Simulasi CREATE-0,302,Found,Thread Group 1-6,text,true,,1492,1085,50,50,http://127.0.0.1:8000/books,19609,0,1
+1779831189186,18332,Simulasi CREATE-1,200,OK,Thread Group 1-6,text,true,,32846,844,50,50,http://127.0.0.1:8000/books,18327,0,1
+1779831172228,37568,Simulasi CREATE,200,OK,Thread Group 1-7,text,true,,35083,1929,50,50,http://127.0.0.1:8000/books,19633,0,1
+1779831172228,19637,Simulasi CREATE-0,302,Found,Thread Group 1-7,text,true,,1492,1085,50,50,http://127.0.0.1:8000/books,19633,0,1
+1779831191866,17930,Simulasi CREATE-1,200,OK,Thread Group 1-7,text,true,,33591,844,50,50,http://127.0.0.1:8000/books,17928,0,1
+1779831173385,37654,Simulasi CREATE,200,OK,Thread Group 1-8,text,true,,35083,1929,50,50,http://127.0.0.1:8000/books,19420,0,1
+1779831173385,19423,Simulasi CREATE-0,302,Found,Thread Group 1-8,text,true,,1492,1085,50,50,http://127.0.0.1:8000/books,19420,0,1
+1779831192809,18230,Simulasi CREATE-1,200,OK,Thread Group 1-8,text,true,,33591,844,50,50,http://127.0.0.1:8000/books,18227,0,1
+1779831174250,37672,Simulasi CREATE,200,OK,Thread Group 1-9,text,true,,35083,1929,50,50,http://127.0.0.1:8000/books,19364,0,1
+1779831174250,19366,Simulasi CREATE-0,302,Found,Thread Group 1-9,text,true,,1492,1085,50,50,http://127.0.0.1:8000/books,19364,0,1
+1779831193618,18304,Simulasi CREATE-1,200,OK,Thread Group 1-9,text,true,,33591,844,50,50,http://127.0.0.1:8000/books,18302,0,0
+1779831175398,37686,Simulasi CREATE,200,OK,Thread Group 1-10,text,true,,35083,1933,50,50,http://127.0.0.1:8000/books,19346,0,1
+1779831175398,19350,Simulasi CREATE-0,302,Found,Thread Group 1-10,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,19346,0,1
+1779831194749,18335,Simulasi CREATE-1,200,OK,Thread Group 1-10,text,true,,33591,844,50,50,http://127.0.0.1:8000/books,18331,0,1
+1779831177236,37676,Simulasi CREATE,200,OK,Thread Group 1-11,text,true,,35828,1933,50,50,http://127.0.0.1:8000/books,19097,0,1
+1779831177236,19102,Simulasi CREATE-0,302,Found,Thread Group 1-11,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,19097,0,1
+1779831196339,18573,Simulasi CREATE-1,200,OK,Thread Group 1-11,text,true,,34336,844,50,50,http://127.0.0.1:8000/books,18569,0,1
+1779831177953,37842,Simulasi CREATE,200,OK,Thread Group 1-12,text,true,,35828,1933,50,50,http://127.0.0.1:8000/books,19189,0,2
+1779831177953,19192,Simulasi CREATE-0,302,Found,Thread Group 1-12,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,19189,0,2
+1779831197145,18650,Simulasi CREATE-1,200,OK,Thread Group 1-12,text,true,,34336,844,50,50,http://127.0.0.1:8000/books,18646,0,1
+1779831180708,37653,Simulasi CREATE,200,OK,Thread Group 1-13,text,true,,35828,1933,50,50,http://127.0.0.1:8000/books,19280,0,1
+1779831180708,19284,Simulasi CREATE-0,302,Found,Thread Group 1-13,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,19280,0,1
+1779831199992,18369,Simulasi CREATE-1,200,OK,Thread Group 1-13,text,true,,34336,844,50,50,http://127.0.0.1:8000/books,18365,0,1
+1779831181855,37737,Simulasi CREATE,200,OK,Thread Group 1-14,text,true,,35828,1933,50,50,http://127.0.0.1:8000/books,19394,0,1
+1779831181855,19399,Simulasi CREATE-0,302,Found,Thread Group 1-14,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,19394,0,1
+1779831201254,18338,Simulasi CREATE-1,200,OK,Thread Group 1-14,text,true,,34336,844,50,50,http://127.0.0.1:8000/books,18331,0,1
+1779831182684,37678,Simulasi CREATE,200,OK,Thread Group 1-15,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,19506,0,1
+1779831182684,19509,Simulasi CREATE-0,302,Found,Thread Group 1-15,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,19506,0,1
+1779831202194,18168,Simulasi CREATE-1,200,OK,Thread Group 1-15,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,18164,0,1
+1779831185060,37236,Simulasi CREATE,200,OK,Thread Group 1-16,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,19069,0,1
+1779831185060,19072,Simulasi CREATE-0,302,Found,Thread Group 1-16,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,19069,0,1
+1779831204132,18164,Simulasi CREATE-1,200,OK,Thread Group 1-16,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,18160,0,1
+1779831185900,37106,Simulasi CREATE,200,OK,Thread Group 1-17,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18821,0,1
+1779831185900,18824,Simulasi CREATE-0,302,Found,Thread Group 1-17,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18821,0,1
+1779831204725,18281,Simulasi CREATE-1,200,OK,Thread Group 1-17,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,18278,0,1
+1779831188775,36494,Simulasi CREATE,200,OK,Thread Group 1-18,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18344,0,1
+1779831188775,18348,Simulasi CREATE-0,302,Found,Thread Group 1-18,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18344,0,1
+1779831207123,18146,Simulasi CREATE-1,200,OK,Thread Group 1-18,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,18141,0,1
+1779831189611,36044,Simulasi CREATE,200,OK,Thread Group 1-19,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18262,0,1
+1779831189611,18266,Simulasi CREATE-0,302,Found,Thread Group 1-19,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18262,0,1
+1779831207877,17778,Simulasi CREATE-1,200,OK,Thread Group 1-19,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,17774,0,1
+1779831190008,36089,Simulasi CREATE,200,OK,Thread Group 1-20,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18228,0,2
+1779831190008,18230,Simulasi CREATE-0,302,Found,Thread Group 1-20,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18228,0,2
+1779831208238,17859,Simulasi CREATE-1,200,OK,Thread Group 1-20,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,17857,0,1
+1779831190376,36063,Simulasi CREATE,200,OK,Thread Group 1-21,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18162,0,1
+1779831190376,18165,Simulasi CREATE-0,302,Found,Thread Group 1-21,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18162,0,1
+1779831208541,17898,Simulasi CREATE-1,200,OK,Thread Group 1-21,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,17894,0,1
+1779831190755,36051,Simulasi CREATE,200,OK,Thread Group 1-22,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18246,0,1
+1779831190755,18251,Simulasi CREATE-0,302,Found,Thread Group 1-22,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18246,0,1
+1779831209006,17800,Simulasi CREATE-1,200,OK,Thread Group 1-22,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,17797,0,1
+1779831191475,35788,Simulasi CREATE,200,OK,Thread Group 1-23,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,17940,0,1
+1779831191475,17943,Simulasi CREATE-0,302,Found,Thread Group 1-23,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,17940,0,1
+1779831209418,17845,Simulasi CREATE-1,200,OK,Thread Group 1-23,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,17842,0,1
+1779831192178,35418,Simulasi CREATE,200,OK,Thread Group 1-24,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18084,0,1
+1779831192178,18087,Simulasi CREATE-0,302,Found,Thread Group 1-24,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18084,0,1
+1779831210265,17331,Simulasi CREATE-1,200,OK,Thread Group 1-24,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,17326,0,1
+1779831192465,35505,Simulasi CREATE,200,OK,Thread Group 1-25,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18143,0,1
+1779831192465,18147,Simulasi CREATE-0,302,Found,Thread Group 1-25,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18143,0,1
+1779831210611,17359,Simulasi CREATE-1,200,OK,Thread Group 1-25,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,17356,0,1
+1779831193261,35183,Simulasi CREATE,200,OK,Thread Group 1-26,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18259,0,2
+1779831193261,18264,Simulasi CREATE-0,302,Found,Thread Group 1-26,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18259,0,2
+1779831211524,16920,Simulasi CREATE-1,200,OK,Thread Group 1-26,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,16915,0,1
+1779831193932,34857,Simulasi CREATE,200,OK,Thread Group 1-27,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18402,0,1
+1779831193932,18406,Simulasi CREATE-0,302,Found,Thread Group 1-27,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18402,0,1
+1779831212338,16451,Simulasi CREATE-1,200,OK,Thread Group 1-27,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,16450,0,1
+1779831194385,34748,Simulasi CREATE,200,OK,Thread Group 1-28,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18380,0,1
+1779831194385,18383,Simulasi CREATE-0,302,Found,Thread Group 1-28,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18380,0,1
+1779831212768,16365,Simulasi CREATE-1,200,OK,Thread Group 1-28,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,16361,0,1
+1779831195119,34454,Simulasi CREATE,200,OK,Thread Group 1-29,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18333,0,1
+1779831195119,18338,Simulasi CREATE-0,302,Found,Thread Group 1-29,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18333,0,1
+1779831213457,16116,Simulasi CREATE-1,200,OK,Thread Group 1-29,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,16112,0,1
+1779831195568,34407,Simulasi CREATE,200,OK,Thread Group 1-30,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18305,0,1
+1779831195568,18308,Simulasi CREATE-0,302,Found,Thread Group 1-30,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18305,0,1
+1779831213876,16099,Simulasi CREATE-1,200,OK,Thread Group 1-30,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,16096,0,1
+1779831195948,34372,Simulasi CREATE,200,OK,Thread Group 1-31,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18507,0,1
+1779831195948,18513,Simulasi CREATE-0,302,Found,Thread Group 1-31,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18507,0,1
+1779831214461,15859,Simulasi CREATE-1,200,OK,Thread Group 1-31,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,15857,0,2
+1779831196778,33880,Simulasi CREATE,200,OK,Thread Group 1-32,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18549,0,0
+1779831196778,18553,Simulasi CREATE-0,302,Found,Thread Group 1-32,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18549,0,0
+1779831215332,15326,Simulasi CREATE-1,200,OK,Thread Group 1-32,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,15323,0,0
+1779831197527,33530,Simulasi CREATE,200,OK,Thread Group 1-33,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18752,0,2
+1779831197527,18757,Simulasi CREATE-0,302,Found,Thread Group 1-33,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18752,0,2
+1779831216285,14772,Simulasi CREATE-1,200,OK,Thread Group 1-33,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,14768,0,1
+1779831197986,33455,Simulasi CREATE,200,OK,Thread Group 1-34,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18700,0,1
+1779831197986,18705,Simulasi CREATE-0,302,Found,Thread Group 1-34,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18700,0,1
+1779831216692,14749,Simulasi CREATE-1,200,OK,Thread Group 1-34,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,14745,0,1
+1779831198345,33514,Simulasi CREATE,200,OK,Thread Group 1-35,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18723,0,1
+1779831198345,18724,Simulasi CREATE-0,302,Found,Thread Group 1-35,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18723,0,1
+1779831217069,14790,Simulasi CREATE-1,200,OK,Thread Group 1-35,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,14785,0,0
+1779831198758,33570,Simulasi CREATE,200,OK,Thread Group 1-36,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18744,0,0
+1779831198758,18749,Simulasi CREATE-0,302,Found,Thread Group 1-36,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18744,0,0
+1779831217506,14822,Simulasi CREATE-1,200,OK,Thread Group 1-36,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,14818,0,1
+1779831199521,33113,Simulasi CREATE,200,OK,Thread Group 1-37,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18385,0,1
+1779831199521,18388,Simulasi CREATE-0,302,Found,Thread Group 1-37,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18385,0,1
+1779831217908,14726,Simulasi CREATE-1,200,OK,Thread Group 1-37,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,14723,0,1
+1779831200416,32533,Simulasi CREATE,200,OK,Thread Group 1-38,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18347,0,1
+1779831200416,18353,Simulasi CREATE-0,302,Found,Thread Group 1-38,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18347,0,1
+1779831218768,14181,Simulasi CREATE-1,200,OK,Thread Group 1-38,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,14178,0,1
+1779831200802,32540,Simulasi CREATE,200,OK,Thread Group 1-39,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18382,0,1
+1779831200802,18386,Simulasi CREATE-0,302,Found,Thread Group 1-39,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18382,0,1
+1779831219187,14155,Simulasi CREATE-1,200,OK,Thread Group 1-39,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,14151,0,1
+1779831201722,32006,Simulasi CREATE,200,OK,Thread Group 1-40,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18278,0,2
+1779831201722,18282,Simulasi CREATE-0,302,Found,Thread Group 1-40,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18278,0,2
+1779831220003,13725,Simulasi CREATE-1,200,OK,Thread Group 1-40,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,13722,0,1
+1779831202518,31529,Simulasi CREATE,200,OK,Thread Group 1-41,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18135,0,1
+1779831202518,18137,Simulasi CREATE-0,302,Found,Thread Group 1-41,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18135,0,1
+1779831220655,13392,Simulasi CREATE-1,200,OK,Thread Group 1-41,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,13389,0,0
+1779831202989,31402,Simulasi CREATE,200,OK,Thread Group 1-42,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18072,0,1
+1779831202989,18076,Simulasi CREATE-0,302,Found,Thread Group 1-42,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18072,0,1
+1779831221065,13326,Simulasi CREATE-1,200,OK,Thread Group 1-42,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,13322,0,1
+1779831203323,31505,Simulasi CREATE,200,OK,Thread Group 1-43,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18164,0,1
+1779831203323,18168,Simulasi CREATE-0,302,Found,Thread Group 1-43,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18164,0,1
+1779831221490,13338,Simulasi CREATE-1,200,OK,Thread Group 1-43,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,13336,0,1
+1779831203662,31475,Simulasi CREATE,200,OK,Thread Group 1-44,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18215,0,2
+1779831203662,18218,Simulasi CREATE-0,302,Found,Thread Group 1-44,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18215,0,2
+1779831221880,13257,Simulasi CREATE-1,200,OK,Thread Group 1-44,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,13254,0,0
+1779831204417,31044,Simulasi CREATE,200,OK,Thread Group 1-45,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18268,0,1
+1779831204417,18272,Simulasi CREATE-0,302,Found,Thread Group 1-45,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18268,0,1
+1779831222691,12770,Simulasi CREATE-1,200,OK,Thread Group 1-45,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,12767,0,1
+1779831205093,30721,Simulasi CREATE,200,OK,Thread Group 1-46,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18238,0,1
+1779831205093,18242,Simulasi CREATE-0,302,Found,Thread Group 1-46,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18238,0,1
+1779831223336,12478,Simulasi CREATE-1,200,OK,Thread Group 1-46,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,12470,0,1
+1779831205428,30744,Simulasi CREATE,200,OK,Thread Group 1-47,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18298,0,1
+1779831205428,18302,Simulasi CREATE-0,302,Found,Thread Group 1-47,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18298,0,1
+1779831223731,12441,Simulasi CREATE-1,200,OK,Thread Group 1-47,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,12437,0,1
+1779831205758,30752,Simulasi CREATE,200,OK,Thread Group 1-48,text,true,,10394,1940,50,50,http://127.0.0.1:8000/books/create,18370,0,1
+1779831205758,18374,Simulasi CREATE-0,302,Found,Thread Group 1-48,text,true,,1527,1089,50,50,http://127.0.0.1:8000/books,18370,0,1
+1779831224133,12377,Simulasi CREATE-1,200,OK,Thread Group 1-48,text,true,,8867,851,50,50,http://127.0.0.1:8000/books/create,12373,0,1
+1779831206099,30799,Simulasi CREATE,200,OK,Thread Group 1-49,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18433,0,1
+1779831206099,18436,Simulasi CREATE-0,302,Found,Thread Group 1-49,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18433,0,1
+1779831224537,12361,Simulasi CREATE-1,200,OK,Thread Group 1-49,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,12358,0,0
+1779831206810,30531,Simulasi CREATE,200,OK,Thread Group 1-50,text,true,,36573,1933,50,50,http://127.0.0.1:8000/books,18114,0,1
+1779831206810,18116,Simulasi CREATE-0,302,Found,Thread Group 1-50,text,true,,1492,1089,50,50,http://127.0.0.1:8000/books,18114,0,1
+1779831224928,12413,Simulasi CREATE-1,200,OK,Thread Group 1-50,text,true,,35081,844,50,50,http://127.0.0.1:8000/books,12410,0,0
+1779831237342,19304,Simulasi DELETE,200,OK,Thread Group 1-50,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,309,0,1
+1779831237342,312,Simulasi DELETE-0,302,Found,Thread Group 1-50,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/323,309,0,1
+1779831237654,18992,Simulasi DELETE-1,200,OK,Thread Group 1-50,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,18988,0,1
+1779831237343,19726,Simulasi DELETE,200,OK,Thread Group 1-1,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,597,0,1
+1779831237343,600,Simulasi DELETE-0,302,Found,Thread Group 1-1,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/274,597,0,1
+1779831237943,19126,Simulasi DELETE-1,200,OK,Thread Group 1-1,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19123,0,1
+1779831237344,20141,Simulasi DELETE,200,OK,Thread Group 1-2,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,997,0,1
+1779831237344,1001,Simulasi DELETE-0,302,Found,Thread Group 1-2,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/275,997,0,1
+1779831238345,19140,Simulasi DELETE-1,200,OK,Thread Group 1-2,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19135,0,1
+1779831237345,20600,Simulasi DELETE,200,OK,Thread Group 1-3,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,1388,0,1
+1779831237345,1392,Simulasi DELETE-0,302,Found,Thread Group 1-3,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/276,1388,0,1
+1779831238737,19208,Simulasi DELETE-1,200,OK,Thread Group 1-3,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19202,0,1
+1779831237345,20982,Simulasi DELETE,200,OK,Thread Group 1-4,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,1780,0,1
+1779831237345,1783,Simulasi DELETE-0,302,Found,Thread Group 1-4,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/277,1780,0,1
+1779831239129,19198,Simulasi DELETE-1,200,OK,Thread Group 1-4,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19193,0,0
+1779831237345,21408,Simulasi DELETE,200,OK,Thread Group 1-5,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,2158,0,1
+1779831237345,2162,Simulasi DELETE-0,302,Found,Thread Group 1-5,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/278,2158,0,1
+1779831239507,19246,Simulasi DELETE-1,200,OK,Thread Group 1-5,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19243,0,1
+1779831237345,21842,Simulasi DELETE,200,OK,Thread Group 1-6,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,2543,0,1
+1779831237345,2546,Simulasi DELETE-0,302,Found,Thread Group 1-6,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/279,2543,0,1
+1779831239892,19295,Simulasi DELETE-1,200,OK,Thread Group 1-6,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19291,0,0
+1779831237346,22166,Simulasi DELETE,200,OK,Thread Group 1-7,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,2895,0,0
+1779831237346,2899,Simulasi DELETE-0,302,Found,Thread Group 1-7,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/280,2895,0,0
+1779831240246,19266,Simulasi DELETE-1,200,OK,Thread Group 1-7,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19263,0,1
+1779831237346,22453,Simulasi DELETE,200,OK,Thread Group 1-9,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,3196,0,1
+1779831237346,3200,Simulasi DELETE-0,302,Found,Thread Group 1-9,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/282,3196,0,1
+1779831240546,19253,Simulasi DELETE-1,200,OK,Thread Group 1-9,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19250,0,1
+1779831237346,22801,Simulasi DELETE,200,OK,Thread Group 1-8,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,3619,0,1
+1779831237346,3623,Simulasi DELETE-0,302,Found,Thread Group 1-8,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/281,3619,0,1
+1779831240969,19178,Simulasi DELETE-1,200,OK,Thread Group 1-8,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19174,0,2
+1779831237346,23215,Simulasi DELETE,200,OK,Thread Group 1-10,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,3943,0,1
+1779831237346,3947,Simulasi DELETE-0,302,Found,Thread Group 1-10,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/283,3943,0,1
+1779831241293,19268,Simulasi DELETE-1,200,OK,Thread Group 1-10,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19264,0,1
+1779831237347,23558,Simulasi DELETE,200,OK,Thread Group 1-11,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,4270,0,0
+1779831237347,4273,Simulasi DELETE-0,302,Found,Thread Group 1-11,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/284,4270,0,0
+1779831241620,19285,Simulasi DELETE-1,200,OK,Thread Group 1-11,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19279,0,1
+1779831237347,23945,Simulasi DELETE,200,OK,Thread Group 1-14,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,4680,0,1
+1779831237347,4683,Simulasi DELETE-0,302,Found,Thread Group 1-14,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/287,4680,0,1
+1779831242029,19263,Simulasi DELETE-1,200,OK,Thread Group 1-14,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19260,0,1
+1779831237347,24388,Simulasi DELETE,200,OK,Thread Group 1-13,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,5019,0,1
+1779831237347,5022,Simulasi DELETE-0,302,Found,Thread Group 1-13,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/286,5019,0,1
+1779831242368,19367,Simulasi DELETE-1,200,OK,Thread Group 1-13,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19363,0,1
+1779831237347,24779,Simulasi DELETE,200,OK,Thread Group 1-12,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,5314,0,1
+1779831237347,5316,Simulasi DELETE-0,302,Found,Thread Group 1-12,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/285,5314,0,1
+1779831242663,19463,Simulasi DELETE-1,200,OK,Thread Group 1-12,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19461,0,0
+1779831237348,25176,Simulasi DELETE,200,OK,Thread Group 1-15,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,5630,0,0
+1779831237348,5633,Simulasi DELETE-0,302,Found,Thread Group 1-15,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/288,5630,0,0
+1779831242980,19544,Simulasi DELETE-1,200,OK,Thread Group 1-15,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19539,0,1
+1779831237348,25630,Simulasi DELETE,200,OK,Thread Group 1-17,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,6034,0,0
+1779831237348,6037,Simulasi DELETE-0,302,Found,Thread Group 1-17,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/290,6034,0,0
+1779831243384,19594,Simulasi DELETE-1,200,OK,Thread Group 1-17,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19589,0,1
+1779831237348,25983,Simulasi DELETE,200,OK,Thread Group 1-16,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,6324,0,0
+1779831237348,6328,Simulasi DELETE-0,302,Found,Thread Group 1-16,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/289,6324,0,0
+1779831243675,19656,Simulasi DELETE-1,200,OK,Thread Group 1-16,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19653,0,1
+1779831237348,26338,Simulasi DELETE,200,OK,Thread Group 1-18,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,6686,0,0
+1779831237348,6689,Simulasi DELETE-0,302,Found,Thread Group 1-18,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/291,6686,0,0
+1779831244036,19650,Simulasi DELETE-1,200,OK,Thread Group 1-18,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19647,0,0
+1779831237348,26745,Simulasi DELETE,200,OK,Thread Group 1-19,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,7012,0,1
+1779831237348,7017,Simulasi DELETE-0,302,Found,Thread Group 1-19,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/292,7012,0,1
+1779831244364,19729,Simulasi DELETE-1,200,OK,Thread Group 1-19,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19725,0,1
+1779831237348,27106,Simulasi DELETE,200,OK,Thread Group 1-20,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,7418,0,1
+1779831237348,7424,Simulasi DELETE-0,302,Found,Thread Group 1-20,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/293,7418,0,1
+1779831244771,19683,Simulasi DELETE-1,200,OK,Thread Group 1-20,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19679,0,1
+1779831237348,27537,Simulasi DELETE,200,OK,Thread Group 1-21,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,7747,0,1
+1779831237348,7749,Simulasi DELETE-0,302,Found,Thread Group 1-21,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/294,7747,0,1
+1779831245097,19788,Simulasi DELETE-1,200,OK,Thread Group 1-21,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,19783,0,0
+1779831237349,28095,Simulasi DELETE,200,OK,Thread Group 1-22,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,8030,0,0
+1779831237349,8032,Simulasi DELETE-0,302,Found,Thread Group 1-22,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/295,8030,0,0
+1779831245381,20063,Simulasi DELETE-1,200,OK,Thread Group 1-22,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20058,0,1
+1779831237349,28500,Simulasi DELETE,200,OK,Thread Group 1-23,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,8414,0,0
+1779831237349,8419,Simulasi DELETE-0,302,Found,Thread Group 1-23,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/296,8414,0,0
+1779831245768,20081,Simulasi DELETE-1,200,OK,Thread Group 1-23,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20077,0,1
+1779831237349,28933,Simulasi DELETE,200,OK,Thread Group 1-24,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,8794,0,0
+1779831237349,8798,Simulasi DELETE-0,302,Found,Thread Group 1-24,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/297,8794,0,0
+1779831246146,20136,Simulasi DELETE-1,200,OK,Thread Group 1-24,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20131,0,1
+1779831237349,29352,Simulasi DELETE,200,OK,Thread Group 1-25,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,9133,0,1
+1779831237349,9138,Simulasi DELETE-0,302,Found,Thread Group 1-25,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/298,9133,0,1
+1779831246486,20215,Simulasi DELETE-1,200,OK,Thread Group 1-25,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20211,0,1
+1779831237349,29775,Simulasi DELETE,200,OK,Thread Group 1-26,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,9533,0,1
+1779831237349,9537,Simulasi DELETE-0,302,Found,Thread Group 1-26,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/299,9533,0,1
+1779831246885,20239,Simulasi DELETE-1,200,OK,Thread Group 1-26,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20233,0,1
+1779831237350,30193,Simulasi DELETE,200,OK,Thread Group 1-28,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,9930,0,0
+1779831237350,9935,Simulasi DELETE-0,302,Found,Thread Group 1-28,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/301,9930,0,0
+1779831247284,20259,Simulasi DELETE-1,200,OK,Thread Group 1-28,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20254,0,1
+1779831237349,30644,Simulasi DELETE,200,OK,Thread Group 1-27,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,10284,0,1
+1779831237349,10289,Simulasi DELETE-0,302,Found,Thread Group 1-27,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/300,10284,0,1
+1779831247637,20356,Simulasi DELETE-1,200,OK,Thread Group 1-27,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20349,0,1
+1779831237350,31022,Simulasi DELETE,200,OK,Thread Group 1-29,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,10695,0,0
+1779831237350,10700,Simulasi DELETE-0,302,Found,Thread Group 1-29,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/302,10695,0,0
+1779831248049,20323,Simulasi DELETE-1,200,OK,Thread Group 1-29,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20320,0,1
+1779831237350,31424,Simulasi DELETE,200,OK,Thread Group 1-30,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,11062,0,0
+1779831237350,11067,Simulasi DELETE-0,302,Found,Thread Group 1-30,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/303,11062,0,0
+1779831248416,20358,Simulasi DELETE-1,200,OK,Thread Group 1-30,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20354,0,1
+1779831237350,31822,Simulasi DELETE,200,OK,Thread Group 1-31,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,11418,0,0
+1779831237350,11422,Simulasi DELETE-0,302,Found,Thread Group 1-31,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/304,11418,0,0
+1779831248772,20400,Simulasi DELETE-1,200,OK,Thread Group 1-31,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20396,0,1
+1779831237350,32238,Simulasi DELETE,200,OK,Thread Group 1-32,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,11732,0,1
+1779831237350,11735,Simulasi DELETE-0,302,Found,Thread Group 1-32,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/305,11732,0,1
+1779831249084,20504,Simulasi DELETE-1,200,OK,Thread Group 1-32,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20500,0,1
+1779831237351,32596,Simulasi DELETE,200,OK,Thread Group 1-35,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,12170,0,0
+1779831237351,12173,Simulasi DELETE-0,302,Found,Thread Group 1-35,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/308,12170,0,0
+1779831249523,20424,Simulasi DELETE-1,200,OK,Thread Group 1-35,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20418,0,1
+1779831237351,33028,Simulasi DELETE,200,OK,Thread Group 1-33,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,12518,0,0
+1779831237351,12523,Simulasi DELETE-0,302,Found,Thread Group 1-33,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/306,12518,0,0
+1779831249873,20506,Simulasi DELETE-1,200,OK,Thread Group 1-33,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20503,0,2
+1779831237351,33455,Simulasi DELETE,200,OK,Thread Group 1-37,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,12842,0,0
+1779831237351,12845,Simulasi DELETE-0,302,Found,Thread Group 1-37,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/310,12842,0,0
+1779831250195,20611,Simulasi DELETE-1,200,OK,Thread Group 1-37,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20606,0,1
+1779831237351,33867,Simulasi DELETE,200,OK,Thread Group 1-36,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,13298,0,0
+1779831237351,13302,Simulasi DELETE-0,302,Found,Thread Group 1-36,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/309,13298,0,0
+1779831250652,20566,Simulasi DELETE-1,200,OK,Thread Group 1-36,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20560,0,1
+1779831237351,34322,Simulasi DELETE,200,OK,Thread Group 1-34,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,13615,0,0
+1779831237351,13617,Simulasi DELETE-0,302,Found,Thread Group 1-34,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/307,13615,0,0
+1779831250968,20705,Simulasi DELETE-1,200,OK,Thread Group 1-34,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20701,0,0
+1779831237351,34713,Simulasi DELETE,200,OK,Thread Group 1-38,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,14152,0,1
+1779831237351,14155,Simulasi DELETE-0,302,Found,Thread Group 1-38,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/311,14152,0,1
+1779831251505,20559,Simulasi DELETE-1,200,OK,Thread Group 1-38,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20555,0,2
+1779831237351,35051,Simulasi DELETE,200,OK,Thread Group 1-39,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,14617,0,1
+1779831237351,14622,Simulasi DELETE-0,302,Found,Thread Group 1-39,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/312,14617,0,1
+1779831251973,20429,Simulasi DELETE-1,200,OK,Thread Group 1-39,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20425,0,0
+1779831237352,35510,Simulasi DELETE,200,OK,Thread Group 1-40,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,15012,0,0
+1779831237352,15017,Simulasi DELETE-0,302,Found,Thread Group 1-40,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/313,15012,0,0
+1779831252368,20494,Simulasi DELETE-1,200,OK,Thread Group 1-40,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20488,0,1
+1779831237352,35891,Simulasi DELETE,200,OK,Thread Group 1-42,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,15443,0,1
+1779831237352,15447,Simulasi DELETE-0,302,Found,Thread Group 1-42,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/315,15443,0,1
+1779831252798,20445,Simulasi DELETE-1,200,OK,Thread Group 1-42,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20442,0,2
+1779831237352,36257,Simulasi DELETE,200,OK,Thread Group 1-44,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,15860,0,1
+1779831237352,15864,Simulasi DELETE-0,302,Found,Thread Group 1-44,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/317,15860,0,1
+1779831253215,20394,Simulasi DELETE-1,200,OK,Thread Group 1-44,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20389,0,1
+1779831237352,36714,Simulasi DELETE,200,OK,Thread Group 1-43,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,16261,0,1
+1779831237352,16265,Simulasi DELETE-0,302,Found,Thread Group 1-43,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/316,16261,0,1
+1779831253616,20450,Simulasi DELETE-1,200,OK,Thread Group 1-43,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20447,0,1
+1779831237352,37054,Simulasi DELETE,200,OK,Thread Group 1-41,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,16634,0,1
+1779831237352,16641,Simulasi DELETE-0,302,Found,Thread Group 1-41,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/314,16634,0,1
+1779831253992,20414,Simulasi DELETE-1,200,OK,Thread Group 1-41,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20410,0,2
+1779831237352,37381,Simulasi DELETE,200,OK,Thread Group 1-45,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,17074,0,1
+1779831237352,17078,Simulasi DELETE-0,302,Found,Thread Group 1-45,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/318,17074,0,1
+1779831254429,20304,Simulasi DELETE-1,200,OK,Thread Group 1-45,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20299,0,1
+1779831237352,37827,Simulasi DELETE,200,OK,Thread Group 1-46,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,17522,0,1
+1779831237352,17527,Simulasi DELETE-0,302,Found,Thread Group 1-46,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/319,17522,0,1
+1779831254878,20301,Simulasi DELETE-1,200,OK,Thread Group 1-46,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20297,0,2
+1779831237353,38227,Simulasi DELETE,200,OK,Thread Group 1-47,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,17987,0,1
+1779831237353,17992,Simulasi DELETE-0,302,Found,Thread Group 1-47,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/320,17987,0,1
+1779831255344,20236,Simulasi DELETE-1,200,OK,Thread Group 1-47,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20231,0,1
+1779831237353,38625,Simulasi DELETE,200,OK,Thread Group 1-49,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,18430,0,1
+1779831237353,18434,Simulasi DELETE-0,302,Found,Thread Group 1-49,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/322,18430,0,1
+1779831255787,20191,Simulasi DELETE-1,200,OK,Thread Group 1-49,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20188,0,1
+1779831237353,39057,Simulasi DELETE,200,OK,Thread Group 1-48,text,true,,28547,1839,50,50,http://127.0.0.1:8000/books,18835,0,1
+1779831237353,18838,Simulasi DELETE-0,302,Found,Thread Group 1-48,text,true,,1492,995,50,50,http://127.0.0.1:8000/books/321,18835,0,1
+1779831256191,20219,Simulasi DELETE-1,200,OK,Thread Group 1-48,text,true,,27055,844,50,50,http://127.0.0.1:8000/books,20215,0,1
+1779831256646,40741,Simulasi UPDATE,200,OK,Thread Group 1-50,text,true,,9745,1936,50,50,http://127.0.0.1:8000/books/9,20134,0,1
+1779831256646,20137,Simulasi UPDATE-0,302,Found,Thread Group 1-50,text,true,,1502,1090,50,50,http://127.0.0.1:8000/books/9,20134,0,1
+1779831276784,20603,Simulasi UPDATE-1,200,OK,Thread Group 1-50,text,true,,8243,846,50,50,http://127.0.0.1:8000/books/9,20600,0,1
+1779831257069,40640,Simulasi UPDATE,200,OK,Thread Group 1-1,text,true,,9745,1932,49,49,http://127.0.0.1:8000/books/9,20070,0,1
+1779831257069,20075,Simulasi UPDATE-0,302,Found,Thread Group 1-1,text,true,,1502,1086,49,49,http://127.0.0.1:8000/books/9,20070,0,1
+1779831277144,20565,Simulasi UPDATE-1,200,OK,Thread Group 1-1,text,true,,8243,846,49,49,http://127.0.0.1:8000/books/9,20560,0,1
+1779831257485,40605,Simulasi UPDATE,200,OK,Thread Group 1-2,text,true,,9745,1932,48,48,http://127.0.0.1:8000/books/9,20070,0,1
+1779831257485,20075,Simulasi UPDATE-0,302,Found,Thread Group 1-2,text,true,,1502,1086,48,48,http://127.0.0.1:8000/books/9,20070,0,1
+1779831277559,20531,Simulasi UPDATE-1,200,OK,Thread Group 1-2,text,true,,8243,846,48,48,http://127.0.0.1:8000/books/9,20527,0,1
+1779831257946,40608,Simulasi UPDATE,200,OK,Thread Group 1-3,text,true,,9745,1932,47,47,http://127.0.0.1:8000/books/9,20059,0,1
+1779831257946,20063,Simulasi UPDATE-0,302,Found,Thread Group 1-3,text,true,,1502,1086,47,47,http://127.0.0.1:8000/books/9,20059,0,1
+1779831278008,20546,Simulasi UPDATE-1,200,OK,Thread Group 1-3,text,true,,8243,846,47,47,http://127.0.0.1:8000/books/9,20542,0,1
+1779831258327,40594,Simulasi UPDATE,200,OK,Thread Group 1-4,text,true,,9745,1932,46,46,http://127.0.0.1:8000/books/9,20069,0,1
+1779831258327,20072,Simulasi UPDATE-0,302,Found,Thread Group 1-4,text,true,,1502,1086,46,46,http://127.0.0.1:8000/books/9,20069,0,1
+1779831278399,20522,Simulasi UPDATE-1,200,OK,Thread Group 1-4,text,true,,8243,846,46,46,http://127.0.0.1:8000/books/9,20520,0,0
+1779831258754,40607,Simulasi UPDATE,200,OK,Thread Group 1-5,text,true,,9745,1932,45,45,http://127.0.0.1:8000/books/9,20029,0,1
+1779831258754,20033,Simulasi UPDATE-0,302,Found,Thread Group 1-5,text,true,,1502,1086,45,45,http://127.0.0.1:8000/books/9,20029,0,1
+1779831278786,20575,Simulasi UPDATE-1,200,OK,Thread Group 1-5,text,true,,8243,846,45,45,http://127.0.0.1:8000/books/9,20569,0,1
+1779831259187,40622,Simulasi UPDATE,200,OK,Thread Group 1-6,text,true,,9745,1932,44,44,http://127.0.0.1:8000/books/9,20020,0,1
+1779831259187,20025,Simulasi UPDATE-0,302,Found,Thread Group 1-6,text,true,,1502,1086,44,44,http://127.0.0.1:8000/books/9,20020,0,1
+1779831279211,20598,Simulasi UPDATE-1,200,OK,Thread Group 1-6,text,true,,8243,846,44,44,http://127.0.0.1:8000/books/9,20595,0,1
+1779831259512,40749,Simulasi UPDATE,200,OK,Thread Group 1-7,text,true,,9745,1932,43,43,http://127.0.0.1:8000/books/9,20185,0,1
+1779831259512,20189,Simulasi UPDATE-0,302,Found,Thread Group 1-7,text,true,,1502,1086,43,43,http://127.0.0.1:8000/books/9,20185,0,1
+1779831279700,20561,Simulasi UPDATE-1,200,OK,Thread Group 1-7,text,true,,8243,846,43,43,http://127.0.0.1:8000/books/9,20556,0,2
+1779831259799,40848,Simulasi UPDATE,200,OK,Thread Group 1-9,text,true,,9745,1932,42,42,http://127.0.0.1:8000/books/9,20320,0,1
+1779831259799,20324,Simulasi UPDATE-0,302,Found,Thread Group 1-9,text,true,,1502,1086,42,42,http://127.0.0.1:8000/books/9,20320,0,1
+1779831280122,20525,Simulasi UPDATE-1,200,OK,Thread Group 1-9,text,true,,8243,846,42,42,http://127.0.0.1:8000/books/9,20521,0,1
+1779831260148,40891,Simulasi UPDATE,200,OK,Thread Group 1-8,text,true,,9745,1932,41,41,http://127.0.0.1:8000/books/9,20360,0,1
+1779831260148,20364,Simulasi UPDATE-0,302,Found,Thread Group 1-8,text,true,,1502,1086,41,41,http://127.0.0.1:8000/books/9,20360,0,1
+1779831280511,20528,Simulasi UPDATE-1,200,OK,Thread Group 1-8,text,true,,8243,846,41,41,http://127.0.0.1:8000/books/9,20524,0,1
+1779831260561,40852,Simulasi UPDATE,200,OK,Thread Group 1-10,text,true,,9745,1936,40,40,http://127.0.0.1:8000/books/9,20379,0,1
+1779831260561,20383,Simulasi UPDATE-0,302,Found,Thread Group 1-10,text,true,,1502,1090,40,40,http://127.0.0.1:8000/books/9,20379,0,1
+1779831280943,20470,Simulasi UPDATE-1,200,OK,Thread Group 1-10,text,true,,8243,846,40,40,http://127.0.0.1:8000/books/9,20466,0,1
+1779831260905,40877,Simulasi UPDATE,200,OK,Thread Group 1-11,text,true,,9745,1936,39,39,http://127.0.0.1:8000/books/9,20478,0,2
+1779831260905,20482,Simulasi UPDATE-0,302,Found,Thread Group 1-11,text,true,,1502,1090,39,39,http://127.0.0.1:8000/books/9,20478,0,2
+1779831281386,20396,Simulasi UPDATE-1,200,OK,Thread Group 1-11,text,true,,8243,846,39,39,http://127.0.0.1:8000/books/9,20392,0,1
+1779831261293,40941,Simulasi UPDATE,200,OK,Thread Group 1-14,text,true,,9745,1936,38,38,http://127.0.0.1:8000/books/9,20546,0,1
+1779831261293,20550,Simulasi UPDATE-0,302,Found,Thread Group 1-14,text,true,,1502,1090,38,38,http://127.0.0.1:8000/books/9,20546,0,1
+1779831281842,20392,Simulasi UPDATE-1,200,OK,Thread Group 1-14,text,true,,8243,846,38,38,http://127.0.0.1:8000/books/9,20389,0,1
+1779831261737,40824,Simulasi UPDATE,200,OK,Thread Group 1-13,text,true,,9745,1936,37,37,http://127.0.0.1:8000/books/9,20563,0,1
+1779831261737,20567,Simulasi UPDATE-0,302,Found,Thread Group 1-13,text,true,,1502,1090,37,37,http://127.0.0.1:8000/books/9,20563,0,1
+1779831282304,20257,Simulasi UPDATE-1,200,OK,Thread Group 1-13,text,true,,8243,846,37,37,http://127.0.0.1:8000/books/9,20255,0,2
+1779831262128,40845,Simulasi UPDATE,200,OK,Thread Group 1-12,text,true,,9745,1936,36,36,http://127.0.0.1:8000/books/9,20576,0,0
+1779831262128,20581,Simulasi UPDATE-0,302,Found,Thread Group 1-12,text,true,,1502,1090,36,36,http://127.0.0.1:8000/books/9,20576,0,0
+1779831282709,20264,Simulasi UPDATE-1,200,OK,Thread Group 1-12,text,true,,8243,846,36,36,http://127.0.0.1:8000/books/9,20261,0,1
+1779831262525,40835,Simulasi UPDATE,200,OK,Thread Group 1-15,text,true,,9745,1936,35,35,http://127.0.0.1:8000/books/9,20638,0,1
+1779831262525,20642,Simulasi UPDATE-0,302,Found,Thread Group 1-15,text,true,,1502,1090,35,35,http://127.0.0.1:8000/books/9,20638,0,1
+1779831283168,20192,Simulasi UPDATE-1,200,OK,Thread Group 1-15,text,true,,8243,846,35,35,http://127.0.0.1:8000/books/9,20188,0,1
+1779831262979,40718,Simulasi UPDATE,200,OK,Thread Group 1-17,text,true,,9745,1936,34,34,http://127.0.0.1:8000/books/9,20643,0,2
+1779831262979,20647,Simulasi UPDATE-0,302,Found,Thread Group 1-17,text,true,,1502,1090,34,34,http://127.0.0.1:8000/books/9,20643,0,2
+1779831283626,20071,Simulasi UPDATE-1,200,OK,Thread Group 1-17,text,true,,8243,846,34,34,http://127.0.0.1:8000/books/9,20068,0,1
+1779831263332,40714,Simulasi UPDATE,200,OK,Thread Group 1-16,text,true,,9745,1936,33,33,http://127.0.0.1:8000/books/9,20710,0,1
+1779831263332,20716,Simulasi UPDATE-0,302,Found,Thread Group 1-16,text,true,,1502,1090,33,33,http://127.0.0.1:8000/books/9,20710,0,1
+1779831284048,19998,Simulasi UPDATE-1,200,OK,Thread Group 1-16,text,true,,8243,846,33,33,http://127.0.0.1:8000/books/9,19995,0,2
+1779831263687,40755,Simulasi UPDATE,200,OK,Thread Group 1-18,text,true,,9745,1936,32,32,http://127.0.0.1:8000/books/9,20805,0,1
+1779831263687,20809,Simulasi UPDATE-0,302,Found,Thread Group 1-18,text,true,,1502,1090,32,32,http://127.0.0.1:8000/books/9,20805,0,1
+1779831284497,19945,Simulasi UPDATE-1,200,OK,Thread Group 1-18,text,true,,8243,846,32,32,http://127.0.0.1:8000/books/9,19941,0,1
+1779831264094,40708,Simulasi UPDATE,200,OK,Thread Group 1-19,text,true,,9745,1936,31,31,http://127.0.0.1:8000/books/9,20851,0,1
+1779831264094,20855,Simulasi UPDATE-0,302,Found,Thread Group 1-19,text,true,,1502,1090,31,31,http://127.0.0.1:8000/books/9,20851,0,1
+1779831284950,19852,Simulasi UPDATE-1,200,OK,Thread Group 1-19,text,true,,8243,846,31,31,http://127.0.0.1:8000/books/9,19849,0,1
+1779831264455,40724,Simulasi UPDATE,200,OK,Thread Group 1-20,text,true,,9745,1936,30,30,http://127.0.0.1:8000/books/9,20904,0,1
+1779831264455,20907,Simulasi UPDATE-0,302,Found,Thread Group 1-20,text,true,,1502,1090,30,30,http://127.0.0.1:8000/books/9,20904,0,1
+1779831285362,19817,Simulasi UPDATE-1,200,OK,Thread Group 1-20,text,true,,8243,846,30,30,http://127.0.0.1:8000/books/9,19813,0,0
+1779831264886,40635,Simulasi UPDATE,200,OK,Thread Group 1-21,text,true,,9745,1936,29,29,http://127.0.0.1:8000/books/9,20900,0,2
+1779831264886,20904,Simulasi UPDATE-0,302,Found,Thread Group 1-21,text,true,,1502,1090,29,29,http://127.0.0.1:8000/books/9,20900,0,2
+1779831285790,19731,Simulasi UPDATE-1,200,OK,Thread Group 1-21,text,true,,8243,846,29,29,http://127.0.0.1:8000/books/9,19728,0,1
+1779831265445,40514,Simulasi UPDATE,200,OK,Thread Group 1-22,text,true,,9745,1936,28,28,http://127.0.0.1:8000/books/9,20783,0,2
+1779831265445,20788,Simulasi UPDATE-0,302,Found,Thread Group 1-22,text,true,,1502,1090,28,28,http://127.0.0.1:8000/books/9,20783,0,2
+1779831286233,19726,Simulasi UPDATE-1,200,OK,Thread Group 1-22,text,true,,8243,846,28,28,http://127.0.0.1:8000/books/9,19722,0,1
+1779831265850,40450,Simulasi UPDATE,200,OK,Thread Group 1-23,text,true,,9745,1936,27,27,http://127.0.0.1:8000/books/9,20750,0,1
+1779831265850,20753,Simulasi UPDATE-0,302,Found,Thread Group 1-23,text,true,,1502,1090,27,27,http://127.0.0.1:8000/books/9,20750,0,1
+1779831286603,19697,Simulasi UPDATE-1,200,OK,Thread Group 1-23,text,true,,8243,846,27,27,http://127.0.0.1:8000/books/9,19693,0,0
+1779831266283,40390,Simulasi UPDATE,200,OK,Thread Group 1-24,text,true,,9745,1936,26,26,http://127.0.0.1:8000/books/9,20798,0,1
+1779831266283,20802,Simulasi UPDATE-0,302,Found,Thread Group 1-24,text,true,,1502,1090,26,26,http://127.0.0.1:8000/books/9,20798,0,1
+1779831287085,19588,Simulasi UPDATE-1,200,OK,Thread Group 1-24,text,true,,8243,846,26,26,http://127.0.0.1:8000/books/9,19584,0,1
+1779831266703,40376,Simulasi UPDATE,200,OK,Thread Group 1-25,text,true,,9745,1936,25,25,http://127.0.0.1:8000/books/9,20794,0,1
+1779831266703,20798,Simulasi UPDATE-0,302,Found,Thread Group 1-25,text,true,,1502,1090,25,25,http://127.0.0.1:8000/books/9,20794,0,1
+1779831287501,19578,Simulasi UPDATE-1,200,OK,Thread Group 1-25,text,true,,8243,846,25,25,http://127.0.0.1:8000/books/9,19575,0,1
+1779831267124,40355,Simulasi UPDATE,200,OK,Thread Group 1-26,text,true,,9745,1936,24,24,http://127.0.0.1:8000/books/9,20760,0,2
+1779831267124,20762,Simulasi UPDATE-0,302,Found,Thread Group 1-26,text,true,,1502,1090,24,24,http://127.0.0.1:8000/books/9,20760,0,2
+1779831287887,19592,Simulasi UPDATE-1,200,OK,Thread Group 1-26,text,true,,8243,846,24,24,http://127.0.0.1:8000/books/9,19588,0,1
+1779831267543,40273,Simulasi UPDATE,200,OK,Thread Group 1-28,text,true,,9745,1936,23,23,http://127.0.0.1:8000/books/9,20653,0,2
+1779831267543,20656,Simulasi UPDATE-0,302,Found,Thread Group 1-28,text,true,,1502,1090,23,23,http://127.0.0.1:8000/books/9,20653,0,2
+1779831288200,19616,Simulasi UPDATE-1,200,OK,Thread Group 1-28,text,true,,8243,846,23,23,http://127.0.0.1:8000/books/9,19611,0,0
+1779831267994,40280,Simulasi UPDATE,200,OK,Thread Group 1-27,text,true,,9745,1936,22,22,http://127.0.0.1:8000/books/9,20637,0,1
+1779831267994,20641,Simulasi UPDATE-0,302,Found,Thread Group 1-27,text,true,,1502,1090,22,22,http://127.0.0.1:8000/books/9,20637,0,1
+1779831288636,19638,Simulasi UPDATE-1,200,OK,Thread Group 1-27,text,true,,8243,846,22,22,http://127.0.0.1:8000/books/9,19634,0,1
+1779831268373,40280,Simulasi UPDATE,200,OK,Thread Group 1-29,text,true,,9745,1936,21,21,http://127.0.0.1:8000/books/9,20678,0,1
+1779831268373,20681,Simulasi UPDATE-0,302,Found,Thread Group 1-29,text,true,,1502,1090,21,21,http://127.0.0.1:8000/books/9,20678,0,1
+1779831289055,19598,Simulasi UPDATE-1,200,OK,Thread Group 1-29,text,true,,8243,846,21,21,http://127.0.0.1:8000/books/9,19593,0,1
+1779831268774,40251,Simulasi UPDATE,200,OK,Thread Group 1-30,text,true,,9745,1936,20,20,http://127.0.0.1:8000/books/9,20680,0,1
+1779831268774,20683,Simulasi UPDATE-0,302,Found,Thread Group 1-30,text,true,,1502,1090,20,20,http://127.0.0.1:8000/books/9,20680,0,1
+1779831289458,19567,Simulasi UPDATE-1,200,OK,Thread Group 1-30,text,true,,8243,846,20,20,http://127.0.0.1:8000/books/9,19564,0,1
+1779831269172,40200,Simulasi UPDATE,200,OK,Thread Group 1-31,text,true,,9745,1936,19,19,http://127.0.0.1:8000/books/9,20655,0,1
+1779831269172,20659,Simulasi UPDATE-0,302,Found,Thread Group 1-31,text,true,,1502,1090,19,19,http://127.0.0.1:8000/books/9,20655,0,1
+1779831289832,19540,Simulasi UPDATE-1,200,OK,Thread Group 1-31,text,true,,8243,846,19,19,http://127.0.0.1:8000/books/9,19535,0,1
+1779831269588,40115,Simulasi UPDATE,200,OK,Thread Group 1-32,text,true,,9745,1936,18,18,http://127.0.0.1:8000/books/9,20701,0,1
+1779831269588,20704,Simulasi UPDATE-0,302,Found,Thread Group 1-32,text,true,,1502,1090,18,18,http://127.0.0.1:8000/books/9,20701,0,1
+1779831290294,19409,Simulasi UPDATE-1,200,OK,Thread Group 1-32,text,true,,8243,846,18,18,http://127.0.0.1:8000/books/9,19406,0,0
+1779831269948,40089,Simulasi UPDATE,200,OK,Thread Group 1-35,text,true,,9745,1936,17,17,http://127.0.0.1:8000/books/9,20706,0,1
+1779831269948,20709,Simulasi UPDATE-0,302,Found,Thread Group 1-35,text,true,,1502,1090,17,17,http://127.0.0.1:8000/books/9,20706,0,1
+1779831290658,19379,Simulasi UPDATE-1,200,OK,Thread Group 1-35,text,true,,8243,846,17,17,http://127.0.0.1:8000/books/9,19376,0,1
+1779831270379,39986,Simulasi UPDATE,200,OK,Thread Group 1-33,text,true,,9745,1936,16,16,http://127.0.0.1:8000/books/9,20633,0,1
+1779831270379,20640,Simulasi UPDATE-0,302,Found,Thread Group 1-33,text,true,,1502,1090,16,16,http://127.0.0.1:8000/books/9,20633,0,1
+1779831291021,19344,Simulasi UPDATE-1,200,OK,Thread Group 1-33,text,true,,8243,846,16,16,http://127.0.0.1:8000/books/9,19339,0,1
+1779831270806,39988,Simulasi UPDATE,200,OK,Thread Group 1-37,text,true,,9745,1936,15,15,http://127.0.0.1:8000/books/9,20645,0,1
+1779831270806,20648,Simulasi UPDATE-0,302,Found,Thread Group 1-37,text,true,,1502,1090,15,15,http://127.0.0.1:8000/books/9,20645,0,1
+1779831291455,19339,Simulasi UPDATE-1,200,OK,Thread Group 1-37,text,true,,8243,846,15,15,http://127.0.0.1:8000/books/9,19336,0,1
+1779831271218,39919,Simulasi UPDATE,200,OK,Thread Group 1-36,text,true,,9745,1936,14,14,http://127.0.0.1:8000/books/9,20607,0,1
+1779831271218,20611,Simulasi UPDATE-0,302,Found,Thread Group 1-36,text,true,,1502,1090,14,14,http://127.0.0.1:8000/books/9,20607,0,1
+1779831291830,19307,Simulasi UPDATE-1,200,OK,Thread Group 1-36,text,true,,8243,846,14,14,http://127.0.0.1:8000/books/9,19303,0,1
+1779831271673,39847,Simulasi UPDATE,200,OK,Thread Group 1-34,text,true,,9745,1936,13,13,http://127.0.0.1:8000/books/9,20462,0,1
+1779831271673,20465,Simulasi UPDATE-0,302,Found,Thread Group 1-34,text,true,,1502,1090,13,13,http://127.0.0.1:8000/books/9,20462,0,1
+1779831292139,19381,Simulasi UPDATE-1,200,OK,Thread Group 1-34,text,true,,8243,846,13,13,http://127.0.0.1:8000/books/9,19378,0,1
+1779831272065,39916,Simulasi UPDATE,200,OK,Thread Group 1-38,text,true,,9745,1936,12,12,http://127.0.0.1:8000/books/9,20484,0,1
+1779831272065,20487,Simulasi UPDATE-0,302,Found,Thread Group 1-38,text,true,,1502,1090,12,12,http://127.0.0.1:8000/books/9,20484,0,1
+1779831292552,19429,Simulasi UPDATE-1,200,OK,Thread Group 1-38,text,true,,8243,846,12,12,http://127.0.0.1:8000/books/9,19425,0,1
+1779831272403,39948,Simulasi UPDATE,200,OK,Thread Group 1-39,text,true,,9745,1936,11,11,http://127.0.0.1:8000/books/9,20440,0,1
+1779831272403,20443,Simulasi UPDATE-0,302,Found,Thread Group 1-39,text,true,,1502,1090,11,11,http://127.0.0.1:8000/books/9,20440,0,1
+1779831292846,19505,Simulasi UPDATE-1,200,OK,Thread Group 1-39,text,true,,8243,846,11,11,http://127.0.0.1:8000/books/9,19501,0,1
+1779831272863,39831,Simulasi UPDATE,200,OK,Thread Group 1-40,text,true,,9745,1936,10,10,http://127.0.0.1:8000/books/9,20346,0,1
+1779831272863,20349,Simulasi UPDATE-0,302,Found,Thread Group 1-40,text,true,,1502,1090,10,10,http://127.0.0.1:8000/books/9,20346,0,1
+1779831293213,19481,Simulasi UPDATE-1,200,OK,Thread Group 1-40,text,true,,8243,846,10,10,http://127.0.0.1:8000/books/9,19478,0,1
+1779831273245,39869,Simulasi UPDATE,200,OK,Thread Group 1-42,text,true,,9745,1936,9,9,http://127.0.0.1:8000/books/9,20409,0,1
+1779831273245,20413,Simulasi UPDATE-0,302,Found,Thread Group 1-42,text,true,,1502,1090,9,9,http://127.0.0.1:8000/books/9,20409,0,1
+1779831293658,19456,Simulasi UPDATE-1,200,OK,Thread Group 1-42,text,true,,8243,846,9,9,http://127.0.0.1:8000/books/9,19451,0,1
+1779831273610,39929,Simulasi UPDATE,200,OK,Thread Group 1-44,text,true,,9745,1936,8,8,http://127.0.0.1:8000/books/9,20476,0,1
+1779831273610,20479,Simulasi UPDATE-0,302,Found,Thread Group 1-44,text,true,,1502,1090,8,8,http://127.0.0.1:8000/books/9,20476,0,1
+1779831294089,19450,Simulasi UPDATE-1,200,OK,Thread Group 1-44,text,true,,8243,846,8,8,http://127.0.0.1:8000/books/9,19446,0,1
+1779831274067,39888,Simulasi UPDATE,200,OK,Thread Group 1-43,text,true,,9745,1936,7,7,http://127.0.0.1:8000/books/9,20443,0,1
+1779831274067,20446,Simulasi UPDATE-0,302,Found,Thread Group 1-43,text,true,,1502,1090,7,7,http://127.0.0.1:8000/books/9,20443,0,1
+1779831294513,19442,Simulasi UPDATE-1,200,OK,Thread Group 1-43,text,true,,8243,846,7,7,http://127.0.0.1:8000/books/9,19434,0,1
+1779831274423,39957,Simulasi UPDATE,200,OK,Thread Group 1-41,text,true,,9745,1936,6,6,http://127.0.0.1:8000/books/9,20521,0,1
+1779831274423,20524,Simulasi UPDATE-0,302,Found,Thread Group 1-41,text,true,,1502,1090,6,6,http://127.0.0.1:8000/books/9,20521,0,1
+1779831294947,19433,Simulasi UPDATE-1,200,OK,Thread Group 1-41,text,true,,8243,846,6,6,http://127.0.0.1:8000/books/9,19430,0,1
+1779831274734,40003,Simulasi UPDATE,200,OK,Thread Group 1-45,text,true,,9745,1936,5,5,http://127.0.0.1:8000/books/9,20586,0,1
+1779831274734,20590,Simulasi UPDATE-0,302,Found,Thread Group 1-45,text,true,,1502,1090,5,5,http://127.0.0.1:8000/books/9,20586,0,1
+1779831295324,19413,Simulasi UPDATE-1,200,OK,Thread Group 1-45,text,true,,8243,846,5,5,http://127.0.0.1:8000/books/9,19410,0,1
+1779831275181,39941,Simulasi UPDATE,200,OK,Thread Group 1-46,text,true,,9745,1936,4,4,http://127.0.0.1:8000/books/9,20518,0,1
+1779831275181,20522,Simulasi UPDATE-0,302,Found,Thread Group 1-46,text,true,,1502,1090,4,4,http://127.0.0.1:8000/books/9,20518,0,1
+1779831295703,19419,Simulasi UPDATE-1,200,OK,Thread Group 1-46,text,true,,8243,846,4,4,http://127.0.0.1:8000/books/9,19416,0,1
+1779831275581,39949,Simulasi UPDATE,200,OK,Thread Group 1-47,text,true,,9745,1936,3,3,http://127.0.0.1:8000/books/9,20587,0,1
+1779831275581,20591,Simulasi UPDATE-0,302,Found,Thread Group 1-47,text,true,,1502,1090,3,3,http://127.0.0.1:8000/books/9,20587,0,1
+1779831296172,19358,Simulasi UPDATE-1,200,OK,Thread Group 1-47,text,true,,8243,846,3,3,http://127.0.0.1:8000/books/9,19355,0,1
+1779831275979,39880,Simulasi UPDATE,200,OK,Thread Group 1-49,text,true,,9745,1936,2,2,http://127.0.0.1:8000/books/9,20566,0,1
+1779831275979,20570,Simulasi UPDATE-0,302,Found,Thread Group 1-49,text,true,,1502,1090,2,2,http://127.0.0.1:8000/books/9,20566,0,1
+1779831296549,19310,Simulasi UPDATE-1,200,OK,Thread Group 1-49,text,true,,8243,846,2,2,http://127.0.0.1:8000/books/9,19306,0,1
+1779831276411,39863,Simulasi UPDATE,200,OK,Thread Group 1-48,text,true,,9745,1936,1,1,http://127.0.0.1:8000/books/9,20533,0,1
+1779831276411,20537,Simulasi UPDATE-0,302,Found,Thread Group 1-48,text,true,,1502,1090,1,1,http://127.0.0.1:8000/books/9,20533,0,1
+1779831296949,19325,Simulasi UPDATE-1,200,OK,Thread Group 1-48,text,true,,8243,846,1,1,http://127.0.0.1:8000/books/9,19321,0,1
